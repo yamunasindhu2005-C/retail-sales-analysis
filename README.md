@@ -94,5 +94,4 @@ HAVING totsales > (
 ```
 
 ## Author
-Harshita — B.E. Electronics and Communication
-[LinkedIn](https://www.linkedin.com/in/harshita-rb)
+YamunaSindhu — B.Tech Electronics and Communication
